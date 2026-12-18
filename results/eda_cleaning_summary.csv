@@ -1,0 +1,3 @@
+veri_seti,raw_rows,null_rows,empty_url_rows,exact_row_duplicates,exact_url_duplicates,exact_url_conflicts,after_exact_dedup_rows,norm_conflict_keys,norm_conflict_rows,norm_duplicate_rows,clean_rows,clean_phishing,clean_legit,clean_phishing_pct,unique_domains
+PhiUSIIL,235795,0,0,425,425,0,235370,43,86,3580,231747,96940,134807,41.83,175467
+Kaggle (benign+phishing),522214,0,0,42,48,6,522172,4029,8291,8119,510024,87621,422403,17.18,145434

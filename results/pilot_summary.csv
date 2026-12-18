@@ -1,0 +1,2 @@
+model,feature_set,n_features,eval_dataset,n_runs,accuracy_mean,accuracy_std,accuracy_mean_pm_std,precision_mean,precision_std,precision_mean_pm_std,recall_mean,recall_std,recall_mean_pm_std,f1_mean,f1_std,f1_mean_pm_std,fpr_mean,fpr_std,fpr_mean_pm_std,fp_mean,fp_std
+logistic_regression,full,14,PhiUSIIL_test,5,0.997592,0.000249,0.9976 ± 0.0002,0.997882,8.1e-05,0.9979 ± 0.0001,0.996359,0.000638,0.9964 ± 0.0006,0.99712,0.000299,0.9971 ± 0.0003,0.001521,5.9e-05,0.0015 ± 0.0001,41.0,1.6

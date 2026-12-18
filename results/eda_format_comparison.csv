@@ -1,0 +1,5 @@
+veri_seti,sinif,adet,https:// (%),http:// (%),Şemasız / öneksiz (%),www. öneki (%),Sonda '/' (%),Yolu (path) var (%),Sorgu (?) var (%),Parça (#) var (%),Alt alan adı var (www hariç) (%),IP tabanlı (%),'@' işareti var (%),HTML '&amp;' var (%),Şüpheli kelime var (%)
+PhiUSIIL,Meşru (0),134807,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,2.88,0.0,0.0,0.0,0.27
+PhiUSIIL,Phishing (1),96940,48.49,51.51,0.0,41.97,35.82,27.0,6.26,0.89,54.28,0.62,1.55,1.19,8.28
+Kaggle,Meşru (0),422403,0.43,7.86,91.72,2.79,26.0,87.72,16.95,0.03,24.11,0.01,0.14,1.6,6.48
+Kaggle,Phishing (1),87621,6.76,14.23,79.0,39.8,27.02,73.35,8.19,0.43,34.66,0.35,0.7,2.97,10.49

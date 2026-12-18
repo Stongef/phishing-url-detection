@@ -1,0 +1,5 @@
+veri_seti,sinif,adet,url_len_mean,url_len_median,url_len_p90,url_len_max,dot_count_mean,dot_count_median,dot_count_p90,dot_count_max,hyphen_count_mean,hyphen_count_median,hyphen_count_p90,hyphen_count_max,digit_count_mean,digit_count_median,digit_count_p90,digit_count_max,suspicious_word_count_mean,suspicious_word_count_median,suspicious_word_count_p90,suspicious_word_count_max
+PhiUSIIL,Meşru (0),134807,27.23,27.0,34.0,58,2.16,2.0,3.0,5,0.08,0.0,0.0,6,0.05,0.0,0.0,8,0.0,0.0,0.0,1
+PhiUSIIL,Phishing (1),96940,46.23,34.0,80.0,6097,2.39,2.0,3.0,99,0.7,0.0,2.0,286,4.33,0.0,11.0,2011,0.12,0.0,0.0,10
+Kaggle,Meşru (0),422403,57.48,46.0,102.0,2175,1.92,2.0,3.0,37,1.85,0.0,6.0,87,5.55,2.0,13.0,1204,0.13,0.0,0.0,16
+Kaggle,Phishing (1),87621,44.29,33.0,76.0,1779,2.47,2.0,4.0,42,0.46,0.0,1.0,32,3.48,0.0,8.0,738,0.16,0.0,1.0,9
